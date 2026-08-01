@@ -13,7 +13,7 @@ public class kk97 {
     
     public static void main(String[] args) {
         kk97 obj=new kk97(4,"Hiya");
-        System.out.println(obj.num);
+        System.out.println(obj.num); // it is working because kk97 is also in the same class else we will use getnum()
         System.out.println(obj.name);
         System.out.println(obj.arr.length);
 
