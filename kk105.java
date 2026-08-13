@@ -41,8 +41,48 @@ public class kk105 {
             }
             return data[ptr];
         }
+        public boolean insert(int item){
+            if(isfull()){
+                System.out.println("overflow");
+                return false;
+            }
+            ptr++;
+            data[ptr]=item;
+            return true;
+        }
+         public boolean delete() throws Exception{
+            if(isempty()){
+                throw new Exception("Underflow");
+                
+                
+            }
+            int removed=data[0];
+            for(int i=0;i<ptr;i++){
+                data[i]=data[i+1];
+            }
+            ptr--;
+            return true;
+         }
+         public void display(){
+            for(int i=0;i<=ptr;i++){
+                System.out.println(data[i]+ " ");
 
-    }
+            }
+         }
+        
+    } 
+     public static void main(String[] args) {
+           kk105 obj =new kk105();
+           customstack stack=obj.new customstack();
+            stack.push(10);
+            stack.push(20);
+            stack.push(30);
+            stack.display();
+            stack.insert(60);
+            stack.display();
+            
+         }
+
 }
     
 
